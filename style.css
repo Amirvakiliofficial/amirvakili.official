@@ -1,0 +1,11 @@
+
+body { font-family: sans-serif; background:#f6f6f6; margin:0; padding:0; }
+header { background:white; padding:25px; text-align:center; box-shadow:0 2px 5px rgba(0,0,0,0.15); }
+.topnav { display:flex; justify-content:center; gap:20px; background:#222; padding:12px; }
+.topnav a { color:white; text-decoration:none; }
+.hero { padding:50px 20px; text-align:center; background:#cfe1ff; margin-top:20px; border-radius:10px; }
+section { padding:25px; }
+.grid { display:flex; gap:20px; flex-wrap:wrap; }
+.card { background:white; padding:15px; border-radius:12px; box-shadow:0 2px 5px rgba(0,0,0,0.1); flex:1 1 250px; }
+.card img { width:100%; border-radius:10px; }
+footer { text-align:center; padding:20px; margin-top:20px; background:#ddd; }
